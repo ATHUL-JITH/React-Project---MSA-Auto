@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name"> MSA Auto</string>
+    <string name="title_activity_main"> MSA Auto</string>
+    <string name="package_name">com.sotech.msaautomobiles</string>
+    <string name="custom_url_scheme">com.sotech.msaautomobiles</string>
+</resources>
